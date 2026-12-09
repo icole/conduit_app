@@ -230,7 +230,7 @@ GEM
       raabro (~> 1.4)
     globalid (1.5.0)
       activesupport (>= 6.1)
-    google-apis-calendar_v3 (0.58.0)
+    google-apis-calendar_v3 (0.59.0)
       google-apis-core (>= 0.15.0, < 2.a)
     google-apis-core (1.4.2)
       addressable (~> 2.9)
@@ -673,7 +673,7 @@ DEPENDENCIES
   debug
   discard (~> 2.0)
   dotenv-rails
-  google-apis-calendar_v3 (~> 0.58.0)
+  google-apis-calendar_v3 (~> 0.59.0)
   google-apis-drive_v3 (~> 0.90.0)
   google-apis-storage_v1
   googleauth (~> 1.17)
