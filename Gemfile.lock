@@ -241,7 +241,7 @@ GEM
       multi_json (~> 1.21, >= 1.21.2)
       representable (~> 3.3, >= 3.3.1)
       retriable (>= 3.1, < 6.0)
-    google-apis-drive_v3 (0.90.0)
+    google-apis-drive_v3 (0.91.0)
       google-apis-core (>= 0.15.0, < 2.a)
     google-apis-storage_v1 (0.72.0)
       google-apis-core (>= 0.15.0, < 2.a)
@@ -674,7 +674,7 @@ DEPENDENCIES
   discard (~> 2.0)
   dotenv-rails
   google-apis-calendar_v3 (~> 0.59.0)
-  google-apis-drive_v3 (~> 0.90.0)
+  google-apis-drive_v3 (~> 0.91.0)
   google-apis-storage_v1
   googleauth (~> 1.17)
   heroicon
