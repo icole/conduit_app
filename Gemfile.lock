@@ -146,7 +146,7 @@ GEM
     crass (1.0.9)
     csv (3.3.7)
     date (3.6.0)
-    debug (1.13.0)
+    debug (1.13.2)
       irb (~> 1.17)
       reline (>= 0.3.8)
     declarative (0.0.20)
@@ -486,7 +486,7 @@ GEM
       zeitwerk (~> 2.6)
     rainbow (3.1.1)
     rake (13.4.2)
-    rbs (4.3.0)
+    rbs (4.4.0)
       logger
       prism (>= 1.6.0)
       tsort
