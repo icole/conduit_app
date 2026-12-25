@@ -144,7 +144,7 @@ GEM
       bigdecimal
       rexml
     crass (1.0.9)
-    csv (3.3.7)
+    csv (3.4.0)
     date (3.6.0)
     debug (1.13.2)
       irb (~> 1.17)
@@ -504,7 +504,7 @@ GEM
       uber (< 0.2.0)
     request_store (1.7.0)
       rack (>= 1.4)
-    resend (1.24.0)
+    resend (1.24.1)
       base64
       httparty (>= 0.22.0)
     retriable (5.0.2)
