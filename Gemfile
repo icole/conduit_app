@@ -31,7 +31,7 @@ gem "acts_as_tenant", "~> 2.3"
 gem "discard", "~> 2.0"
 
 # Audit trail for model changes [https://github.com/paper-trail-gem/paper_trail]
-gem "paper_trail", "~> 17.0"
+gem "paper_trail", "~> 17.1"
 
 # JWT for secure token generation
 gem "jwt", "~> 2.10"
